@@ -1,5 +1,7 @@
 # Klasifikasi Kategori Kualitas Udara (ISPU) DKI Jakarta
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gustisuryaa/fds-Air-Quality-Index-Jakarta/blob/main/Air_Quality_Index_Jakarta.ipynb)
+
 Tugas Proyek **Model Klasifikasi dengan Supervised Learning**, mata kuliah Fundamental Data Science, Universitas Islam Indonesia.
 
 ## Deskripsi
