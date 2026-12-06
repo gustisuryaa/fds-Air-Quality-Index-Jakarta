@@ -17,18 +17,6 @@ Membangun dan membandingkan dua model klasifikasi (Logistic Regression dan Rando
 | Jumlah fitur | 11 kolom mentah (10 fitur kandidat dan 1 target) |
 | Target | `categori` (6 kelas) |
 
-## Isi Repository
-
-| Berkas | Keterangan |
-|---|---|
-| `Air_Quality_Index_Jakarta.ipynb` | Notebook utama: collecting data, cleaning/pre-processing, EDA, modeling, evaluation |
-| `README.md` | Dokumen ini |
-
-## Cara Menjalankan
-
-1. Buka notebook di Google Colab (tombol **Open in Colab** di bagian atas notebook).
-2. Isi variabel `NIM_KETUA` dengan NIM ketua kelompok (dipakai sebagai `random_state`).
-3. Jalankan semua sel lewat **Runtime → Run all**. Dataset diunduh otomatis dengan `kagglehub`.
 
 ## Anggota Kelompok
 
