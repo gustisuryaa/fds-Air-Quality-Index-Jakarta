@@ -22,7 +22,7 @@ Membangun dan membandingkan dua model klasifikasi (Logistic Regression dan Rando
 
 | No | Nama | NIM | Peran |
 |---|---|---|---|
-| 1 | [ISI] | [ISI] | Ketua |
-| 2 | [ISI] | [ISI] | Anggota |
-| 3 | [ISI] | [ISI] | Anggota |
-| 4 | [ISI] | [ISI] | Anggota |
+| 1 | Gusti Surya Aditama  | 25523053| Ketua |
+| 2 | Muhammad Lutfi Syarif| 25523021 | Anggota |
+| 3 | Wahyu Nurgholib Razak | 25523057 | Anggota |
+| 4 | Muahammad Ziaul Haq |  25523065 | Anggota |
